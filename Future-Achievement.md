@@ -6,4 +6,4 @@
 * Each Item
   * Allow user to add note
 ## Late Stage
-* Use machine learning to predict amount of time to finish one task
+* Use machine learning to predict amount of time to finish one task (this is too dependent). Might predict the workload of a course.
